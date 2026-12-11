@@ -25,6 +25,8 @@ public class UserEntity implements UserDetails {
     private String password;
     @Column(name = "email", nullable = false, unique = true)
     private String email;
+    @Column(name = "is_verified", nullable = false)
+    private boolean verified;
 
     @Override
     public Collection<? extends GrantedAuthority> getAuthorities() {
@@ -49,7 +51,7 @@ public class UserEntity implements UserDetails {
 
     @Override
     public boolean isEnabled() {
-        return UserDetails.super.isEnabled();
+        return verified;
     }
 }
 

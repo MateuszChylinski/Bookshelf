@@ -14,13 +14,13 @@
             <form class="d-flex" th:action="@{/books/search}" method="get">
 
                 <input
-                       th:field="${userTopNavbarQuery.q}"
-                       class="form-control d-flex me-2 mt-1"
-                       type="text"
-                       placeholder="Search"
-                       aria-label="Search"
-                       required
-                       pattern=".*\S+.*">
+                        th:field="${userTopNavbarQuery.q}"
+                        class="form-control d-flex me-2 mt-1"
+                        type="text"
+                        placeholder="Search"
+                        aria-label="Search"
+                        required
+                        pattern=".*\S+.*">
                 <button class="btn btn-outline-success mt-1" type="submit">Search</button>
             </form>
         </div>
