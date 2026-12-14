@@ -1,5 +1,6 @@
 package com.example.bookshelf.controller;
 
+import com.example.bookshelf.config.AuthenticatorVerifier;
 import com.example.bookshelf.config.PasswordEncoderConfig;
 import com.example.bookshelf.config.SecurityConfig;
 import com.example.bookshelf.model.records.HttpError;
@@ -34,6 +35,8 @@ public class UserQueryControllerTest {
     private BookRestService mockService;
     @MockitoBean
     private UserDetailsService userDetailsService;
+    @MockitoBean
+    private AuthenticatorVerifier authenticatorVerifier;
 
     // user query | prepare a call with long query. Should return 0 items
     @Test

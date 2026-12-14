@@ -1,5 +1,6 @@
 package com.example.bookshelf.controller;
 
+import com.example.bookshelf.config.AuthenticatorVerifier;
 import com.example.bookshelf.config.PasswordEncoderConfig;
 import com.example.bookshelf.config.SecurityConfig;
 import com.example.bookshelf.model.records.HttpError;
@@ -35,6 +36,8 @@ public class DetailedControllerTest {
     private BookRestService mockService;
     @MockitoBean
     private UserDetailsService userDetailsService;
+    @MockitoBean
+    private AuthenticatorVerifier authenticatorVerifier;
 
     //TODO check if user is loggedi n
 
